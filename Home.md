@@ -14,20 +14,22 @@ Do not worry there are no virus from it.
 
 # Instructions
 ## 0. To Run the Game
-    To run the game, you can download the entire git to your computer, and to play the game use the executable Version 1.2 (Our latest and greatest version of the game).
+To run the game, you can download the entire git to your computer, and to play the game use the executable Version 1.2 (Our latest and greatest version of the game).
+
 ![](https://forums.unrealengine.com/filedata/fetch?id=1192439)
 ### Figure A
-## 1. In The Museum
 
-    In the Museum level, you can teleport around the floor. In order to teleport around the world, you see the blue circle on the ground. While seeing the blue circle, you can teleport to the spot by pressing the A button (Button.One) on the Oculus Controller (Right Controller).   Also if you look at the different Stands for the Characters, there will be different colors for the level, you can transport to different worlds by pressing A button (Button.One) while looking at the stand for the character. 
+## 1. In The Museum
+In the Museum level, you can teleport around the floor. In order to teleport around the world, you see the blue circle on the ground. While seeing the blue circle, you can teleport to the spot by pressing the A button (Button.One) on the Oculus Controller (Right Controller).   Also if you look at the different Stands for the Characters, there will be different colors for the level, you can transport to different worlds by pressing A button (Button.One) while looking at the stand for the character. 
 
 ## 2. Egyptian Level 
-    In this world, you can hit the mummies with your sword on your hand. Also you can teleport in this world as well. While seeing the blue circle, you can teleport to the spot by pressing the A button (Button.One) on the Oculus Controller (Right Controller). In order to go back to the museum, you can hit the Triple Line button on the Oculus Controller (Left Controller), or you can find the treasure chest on the map by teleporting around and look at the treasure chest (which will show up a green circle) and pressing the A button (Button.One).
+In this world, you can hit the mummies with your sword on your hand. Also you can teleport in this world as well. While seeing the blue circle, you can teleport to the spot by pressing the A button (Button.One) on the Oculus Controller (Right Controller). In order to go back to the museum, you can hit the Triple Line button on the Oculus Controller (Left Controller), or you can find the treasure chest on the map by teleporting around and look at the treasure chest (which will show up a green circle) and pressing the A button (Button.One).
 
 ## 3. Medieval Level 
-    In this world, you are on top of a tower, but can not teleport around. You will notice that you have a bow on the left hand and an arrow on the right hand. You can attach the arrow on the Bow by putting your controllers close together and, press and hold the Axis1D.SecondaryIndexTrigger (Right Controller). While holding the Axis1D.SecondaryIndexTrigger (Right Controller) you can pull the arrow back and to release the arrow, just release the trigger of the right controller. In this one, you have infinite amount of arrrows and just hit the targets. You don’t have to hit all the targets, mind you. In order to go back to the museum, you can hit the Triple Line button on the Oculus Controller (Left Controller). 
+In this world, you are on top of a tower, but can not teleport around. You will notice that you have a bow on the left hand and an arrow on the right hand. You can attach the arrow on the Bow by putting your controllers close together and, press and hold the Axis1D.SecondaryIndexTrigger (Right Controller). While holding the Axis1D.SecondaryIndexTrigger (Right Controller) you can pull the arrow back and to release the arrow, just release the trigger of the right controller. In this one, you have infinite amount of arrrows and just hit the targets. You don’t have to hit all the targets, mind you. In order to go back to the museum, you can hit the Triple Line button on the Oculus Controller (Left Controller). 
+
 ## 4. Japan Level 
-    In this world, you can grab ninja stars from the ground and hit the targets that are close to them. To pick them up, place your controller close to the ninja star, and hold down the PrimaryHandTrigger (Left Controller) or SecondaryHandTrigger( Right Controller) to hold it in your hand. To let them go, just release the PrimaryHandTrigger (Left Controller) or SecondaryHandTrigger( Right Controller) depending on which hand you use to pick it up. Also there are targets close to the red temple buildings, they are not affected by the stars, but you can hit them with your virtual hands by getting close to them and punch them. In order to go back to the museum, you can hit the Triple Line button on the Oculus Controller (Left Controller).
+In this world, you can grab ninja stars from the ground and hit the targets that are close to them. To pick them up, place your controller close to the ninja star, and hold down the PrimaryHandTrigger (Left Controller) or SecondaryHandTrigger( Right Controller) to hold it in your hand. To let them go, just release the PrimaryHandTrigger (Left Controller) or SecondaryHandTrigger( Right Controller) depending on which hand you use to pick it up. Also there are targets close to the red temple buildings, they are not affected by the stars, but you can hit them with your virtual hands by getting close to them and punch them. In order to go back to the museum, you can hit the Triple Line button on the Oculus Controller (Left Controller).
 
 # References
 
