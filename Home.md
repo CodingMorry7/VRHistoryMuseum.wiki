@@ -9,7 +9,7 @@ The game starts off in a supposedly, ordinary history museum. This museum, howev
 The purpose of the game is to be adventurous and to explore different times and worlds that are offered in the museum. You can travel to any world level. In certain cases, you must find a way into a certain world. By going into each world they are given a certain scene and each one is different from each other. This was all of our first time using Virtual Reality and also most of the tutorials while looking up were Vive instead of Oculus. The tough part was trying to translate the Vive stuff from the tutorial to make it work with the Oculus. Overall, this game was a lot of fun to work on and can be in pain in the butt. If I were to work on a Virtual Reality project again, I believe all of us would do it again in a heartbeat. Also to the people, who say that virtual reality is a fad or going away, you need to try it out yourself. 
 
 # Prerequisites
-    If you are planning on using the game, please make sure your computer is able to run Oculus Rift. If you want to check if your computer is compatible with Oculus Rift, use the Oculus Rift’s website tool(towards the bottom) to check your computer https://www.oculus.com/rift/#oui-csl-rift-games=robo-recall
+If you are planning on using the game, please make sure your computer is able to run Oculus Rift. If you want to check if your computer is compatible with Oculus Rift, use the Oculus Rift’s website tool(towards the bottom) to check your computer https://www.oculus.com/rift/#oui-csl-rift-games=robo-recall
 Do not worry there are no virus from it. 
 
 # Instructions
